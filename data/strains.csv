@@ -1,0 +1,13 @@
+﻿gene_symbol,mutant_name,chromosome,phenotype,mode_of_inheritance,notes
+y,yellow,X (chr 1),yellow body color (vs. brick-red wild type),recessive,X-linked; hemizygous males always show phenotype
+w,white,X (chr 1),white eyes (vs. red/brown wild type),recessive,X-linked; hemizygous males always show phenotype
+B,bar,X (chr 1),narrow bar-shaped eyes (vs. round red wild type),dominant,X-linked; heterozygous females have intermediate "ultra-bar" phenotype
+ap56f,apterous,chr 2,wingless (no wings),recessive,Carolina stock; differs from standard ap at chr 3 in D. melanogila reference genome
+vg,vestigial,chr 2,shrunken crumpled wings (vs. normal full wings),recessive,
+se,sepia,chr 3,dark brown eyes (vs. red/brown wild type),recessive,
+W,wrinkled,chr 3,wrinkled wings (vs. smooth full wings),dominant,
+e,ebony,chr 3,dark/black body color (vs. tan/light-brown wild type),recessive,
+Antp,antennapedia,chr 3,leg-like structures on head in place of antennae,dominant,Maintained on TM3 balancer: Antp(=[73b] ss[a] / TM3 sb[1]. Lethal as homozygote.
+y-w,yellow-white double,chr 1 (X),yellow body + white eyes,both recessive,Used for two-point mapping on X
+b-vg,black-vestigial double,chr 2,black body + vestigial wings,both recessive,"Used for two-point mapping on chr 2. [TO CONFIRM: is b = black body? Carolina stock]"
+se-e,sepia-ebony double,chr 3,sepia eyes + ebony body,both recessive,Used for two-point mapping on chr 3
