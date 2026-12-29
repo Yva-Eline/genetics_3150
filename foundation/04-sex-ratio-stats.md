@@ -62,7 +62,7 @@ E_male = E_female = 100
 
 df = 1, critical value = 3.841
 
-0.50 < 3.841 â†’ fail to reject Hâ‚€. Sex ratio is consistent with 1:1.
+0.50 < 3.841 → fail to reject Hâ‚€. Sex ratio is consistent with 1:1.
 ```
 
 ### Common mistakes
@@ -70,7 +70,7 @@ df = 1, critical value = 3.841
 - **Forgetting to use the total (N) to calculate expected counts.** The expected counts are based on *your* total, not some arbitrary number.
 - **Using the wrong degrees of freedom.** For a 2-category test (male/female), df is always 1.
 - **Confusing the chi-square test with a t-test.** You're testing a ratio/proportion, not a mean. Chi-square is correct here.
-- **Not scoring enough flies.** With very small N (say, < 30), the chi-square approximation breaks down. Aim for at least 50â€“100
+- **Not scoring enough flies.** With very small N (say, < 30), the chi-square approximation breaks down. Aim for at least 50–100
   offspring per vial.
 
 ## Why might the sex ratio deviate from 1:1?
@@ -83,4 +83,4 @@ df = 1, critical value = 3.841
 - **Incorrect sexing** Newly emerged flies and some phenotypes are more challenging to accurately sex. Confirm with your TA if you are unsure, but practice practice practice
 - **Not scoring enough flies / not repeating the cross.** A single vial with a small number of scored offspring can look skewed just by chance. 
   You are not required to do formal replicates, but you can run this sex ratio for each mutant strain you are given multiple times, and the **average across runs will get closer to 1:1** 
-  as your total N increases. If one vial gives you 55:45 and a second gives you 48:52, the combined 103:97 is much closer to the expected ratio â€” and that's exactly what the chi-square is testing for.
+  as your total N increases. If one vial gives you 55:45 and a second gives you 48:52, the combined 103:97 is much closer to the expected ratio — and that's exactly what the chi-square is testing for.

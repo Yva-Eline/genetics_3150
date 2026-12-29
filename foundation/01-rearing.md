@@ -7,11 +7,11 @@ weeks of lab will cover these skills hands-on, but you should come prepared by r
 
 ```
 
-Egg â†’ 1st instar â†’ 2nd instar â†’ 3rd instar â†’ Pupa â†’ Adult
+Egg → 1st instar → 2nd instar → 3rd instar → Pupa → Adult
 
 ```
 
-At 25Â°C (room temp), the full cycle takes about **10â€“14 days** from egg to adult.
+At 25°C (room temp), the full cycle takes about **10–14 days** from egg to adult.
 
 ![**Image 1:** *Drosophila* life cycle](../images/drosophila_life_cycle.png)
 
@@ -49,16 +49,16 @@ summarizes what you need to know.*
 
 - **Focus with the focus knob first**, then adjust for fine focus in with the zoom enhancer. 
 
-- **Adjust the light** â€” too much light washes out detail; too little and you can't see. Aim for even, shadow-free illumination.
+- **Adjust the light** — too much light washes out detail; too little and you can't see. Aim for even, shadow-free illumination.
 
 - **Move the specimen**, not your eyes. Use the paintbrush to move flies & move the card to scan flies etc. 
 
 ### Looking for larvae
 
-- Larvae are on the **surface of the medium** or in the upper 1â€“2 cm of the food. They tend to cluster near the food surface where
+- Larvae are on the **surface of the medium** or in the upper 1–2 cm of the food. They tend to cluster near the food surface where
   oxygen is available.
 
-- **Tilt the vial** so the food is at an angle â€” larvae will be visible against the food surface and between the food and walls of the vial.
+- **Tilt the vial** so the food is at an angle — larvae will be visible against the food surface and between the food and walls of the vial.
 
 - **Eggs** eggs are extremely tiny and not visible under the dissecting scope.  
 
@@ -66,7 +66,7 @@ summarizes what you need to know.*
 
 - **2nd instar** larvae are about 1 mm. Easier to spot.
 
-- **3rd instar** larvae are about 4â€“5 mm. Easy to see. They're usually near the top of the food, close to where they'll pupate and beginning
+- **3rd instar** larvae are about 4–5 mm. Easy to see. They're usually near the top of the food, close to where they'll pupate and beginning
   to climb the walls of the vial.
 
 - **Count them** if you're doing a development time project.Record the date and the number of each instar you see. Record the dates for each
@@ -113,14 +113,14 @@ summarizes what you need to know.*
 
 - Add **a few grains of live yeast** per vial.
 
-- The yeast is not food for the flies â€” it's an additional nutrient source that promotes higher **fecundity** (egg production).
+- The yeast is not food for the flies — it's an additional nutrient source that promotes higher **fecundity** (egg production).
   Flies will survive without it, but they won't reproduce as well.
 
 ### Preparing the medium
 
 - Your TA will provide **measuring cups** and a **hands-on tutorial** for mixing.
 
-- The correct consistency is **firm but not hard; moist but not runny** â€” like play-doh or kinetic sand.
+- The correct consistency is **firm but not hard; moist but not runny** — like play-doh or kinetic sand.
 
 - Let it **dry for a few minutes** before adding flies. 
 
@@ -132,7 +132,7 @@ summarizes what you need to know.*
 |---|---|---|---|
 | **Too dry** | Medium is cracked, hard, pulls away from the walls | Flies can't get moisture; they desiccate and die | Add a few drops of water to the vial wall (not the food) or make the next batch with slightly more liquid |
 | **Too moist** | Medium is soupy, wet spots on the vial wall, media slides around when inverting the vial, flies leave wet trails | Flies drown in the liquid; mold grows faster | Make the next batch with less liquid; add a few flakes of F4-24 |
-| **No yeast** | Medium looks normal, but flies aren't producing visible larvae after 1 week | No yeast  â†’ low fecundity | You can't easily fix this in an existing vial. Make sure to add yeast next time. |
+| **No yeast** | Medium looks normal, but flies aren't producing visible larvae after 1 week | No yeast  → low fecundity | You can't easily fix this in an existing vial. Make sure to add yeast next time. |
 | **Too much yeast** | Medium turns **grey/green-grey** and looks slightly moldy (it's not mold, it's excess yeast fermentation) | The grey medium is off-putting to flies and can reduce viability | Can't fix an existing vial. Use less yeast next time. A *small* amount of grey is normal; a *lot* is a problem. |
 
 ### Rule of thumb
@@ -152,9 +152,9 @@ summarizes what you need to know.*
 
 | Incubator | Temperature | Use |
 |---|---|---|
-| Room temp | ~25Â°C | Standard rearing |
-| Low temp | **15Â°C** (thermometer in place) | Delayed development, extended virgin window |
-| High temp | **30Â°C** (temp + humidity sensor in place) | Temperature-dependent phenotype experiments (Project 20), selection experiments (Project 18) |
+| Room temp | ~25°C | Standard rearing |
+| Low temp | **15°C** (thermometer in place) | Delayed development, extended virgin window |
+| High temp | **30°C** (temp + humidity sensor in place) | Temperature-dependent phenotype experiments (Project 20), selection experiments (Project 18) |
 
 ### What temperature does to development
 
@@ -178,7 +178,7 @@ summarizes what you need to know.*
 
   - Use **flug vials** (skinny vials with tight foam plugs) for
 
-    high-temp work â€” the tight seal reduces moisture loss
+    high-temp work — the tight seal reduces moisture loss
 
   - Monitor your vials **every day** at high temp
 
@@ -186,7 +186,7 @@ summarizes what you need to know.*
 
 - Drosophila tend to **eclose near dawn** (this is called **circadian-controlled eclosion** or **eclosion rhythm**).
 
-- In the low-temp (15Â°C) incubator, flies may **not eclose while in the dark**. They often eclose shortly after you remove the
+- In the low-temp (15°C) incubator, flies may **not eclose while in the dark**. They often eclose shortly after you remove the
   vial and expose it to light (~10 minutes). This may be a response to light, to the return to room temperature, or both.
 
 - **Practical implication:** If you're collecting virgins from a low-temp vial, expect to do your collection **in the morning**, after the vials have been at room temp and in the light for a
@@ -201,7 +201,7 @@ summarizes what you need to know.*
 1. **Morning:** Remove **all adults** from the vial and transfer them to a new/transfer vial.
     This clears out any adults that were already there.
 
-2. **Afternoon (same day):** Remove **newly emerged adults** from the vial. These flies eclosed within the last 8â€“14 hours.
+2. **Afternoon (same day):** Remove **newly emerged adults** from the vial. These flies eclosed within the last 8–14 hours.
 
 3. **Sex the flies.** Segregate the females and males into separate **virgin capture vials**
 
@@ -209,19 +209,19 @@ summarizes what you need to know.*
 
 ### Why this works
 
-- Drosophila females can mate **8â€“10 hours** after eclosion.
+- Drosophila females can mate **8–10 hours** after eclosion.
 
 - If you collect females within **8-10 hours** of eclosion, they are very likely virgins.
 
-- **Using the 15Â°C incubator extends the window.** Flies that eclose at 15Â°C take longer to become sexually mature, so you can
-  stretch the collection window to **12â€“14 hours** with more confidence.
+- **Using the 15°C incubator extends the window.** Flies that eclose at 15°C take longer to become sexually mature, so you can
+  stretch the collection window to **12–14 hours** with more confidence.
 
 - **It's not foolproof.** Always do a **virgin check**:
 
   - Place your "virgin" females in a vial with food (no males).
   - After **5 days**, check for **larvae** in the vial.
-  - If there are larvae â†’ the female was **not** a virgin. Discard that vial of females (or use them to make more flies).
-  - If there are no larvae â†’ you're good. Proceed with the cross.
+  - If there are larvae → the female was **not** a virgin. Discard that vial of females (or use them to make more flies).
+  - If there are no larvae → you're good. Proceed with the cross.
 
 ### Troubleshooting virgin collection
 
@@ -229,8 +229,8 @@ summarizes what you need to know.*
 |---|---|---|
 | No new adults emerging | Flies are in the pupal stage but haven't eclosed yet; or temp is too low | Wait longer; check the incubator temp; make sure the vial isn't too cold |
 | Too many adults (can't tell which are new) | You didn't remove all adults in the morning step | Be more thorough in the morning removal; use a nap + transfer technique |
-| Females are mating before you collect them | You're collecting too late (> 10 hrs after eclosion) | Collect earlier in the day; use the 15Â°C incubator to extend the window |
-| Your "virgins" produced larvae on day 5 | The female mated before you collected her | This happens. It's not a catastrophe â€” just discard that cross and start over. Don't be discouraged. |
+| Females are mating before you collect them | You're collecting too late (> 10 hrs after eclosion) | Collect earlier in the day; use the 15°C incubator to extend the window |
+| Your "virgins" produced larvae on day 5 | The female mated before you collected her | This happens. It's not a catastrophe — just discard that cross and start over. Don't be discouraged. |
 
 ## Setting up a cross
 
@@ -246,29 +246,29 @@ A label should include (at minimum):
 
 - **Project number** (e.g., "Proj 5" or "Proj 22")
 
-- **What's in the vial** â€” the cross or strain (e.g., "y/+ F1 â™€
+- **What's in the vial** — the cross or strain (e.g., "y/+ F1 ×
 
   y/y tester" or "wild type stock")
 
-- **Pertinent details** â€” e.g., "check for larvae day 5 (virgin
+- **Pertinent details** — e.g., "check for larvae day 5 (virgin
 
-  check)", "30Â°C", "remove parents day 7"
+  check)", "30°C", "remove parents day 7"
 
 > **Example label:**
 
-> `12/15 | Y. Eline, Sec 3 | Proj 5 | y/+ F1 â™€ y/y tester |
+> `12/15 | Y. Eline, Sec 3 | Proj 5 | y/+ F1 × y/y tester |
 
-> check larvae day 5 | 25Â°C`
+> check larvae day 5 | 25°C`
 
 **Why this matters:** You're working in a group. Your labmate needs to be able to pick up your vial, read the label, and know exactly
-what's going on without asking you. If your label says "F1 â™€ B" with no date, no project, and no name, your labmate has no idea
+what's going on without asking you. If your label says "F1 × B" with no date, no project, and no name, your labmate has no idea
 what they're looking at and most likely, you won't remember either.
 
 ### The cross setup
 
 1. **Label the vial first** (before you add any flies).
 
-2. **Add your cross:** typically 5â€“10 pairs of mated or unmated flies (depending on the cross type). 
+2. **Add your cross:** typically 5–10 pairs of mated or unmated flies (depending on the cross type). 
 See [03-crosses.md](03-crosses.md) for the different cross types.
 
 3. **Add the label to the vial** and place the vial in your group's tray.
@@ -285,7 +285,7 @@ See [03-crosses.md](03-crosses.md) for the different cross types.
 
    - Expected F1 phenotype(s)
 
-   - When to check for offspring (typically 5â€“7 days)
+   - When to check for offspring (typically 5–7 days)
 
 ### Lab notebook
 
@@ -312,12 +312,12 @@ session. This section summarizes the key points.*
    adults to an **empty, large vial with a foam stopper** using the **tapping method** before napping.
 
 2. **Use the large vial, not the skinny flug vial.** The nap wand doesn't fit between the flug and the vial wall, and the flug
-   makes the vial airtight â€” the flies stay exposed to fumes even after you remove the wand.
+   makes the vial airtight — the flies stay exposed to fumes even after you remove the wand.
 
 3. **Don't over-nap.** This is the #1 way students kill their flies. The ideal nap is **~90 seconds** with the wand in the vial. 
-   Remove the wand. Wait **3â€“4 minutes**. Most flies should be snoozing. A few may still be moving but will be slow enough to handle.
+   Remove the wand. Wait **3–4 minutes**. Most flies should be snoozing. A few may still be moving but will be slow enough to handle.
 
-4. **Twitching is normal.** Napped flies twitch. This is a good sign â€” it means they're anesthetized but alive. They'll stay
+4. **Twitching is normal.** Napped flies twitch. This is a good sign — it means they're anesthetized but alive. They'll stay
    napped for about **30 minutes**.
 
 5. **If a fly isn't moving at all and isn't twitching**, it may be dead. Check by gently prodding it with a brush. If there's no
@@ -337,7 +337,7 @@ session. This section summarizes the key points.*
 
 ### The tap transfer (napping-free option)
 
-Your TA will demonstrate this oneâ€”it's hard to explain in words and it's a bit like close-up magic sleight of hand. You'll feel amazing the first time you land it successfully
+Your TA will demonstrate this one—it's hard to explain in words and it's a bit like close-up magic sleight of hand. You'll feel amazing the first time you land it successfully
 
 - **Tap** the closed source vial gently on the table to knock the flies to the bottom of the vial.
 - **Invert the open vial open-to-open** over the receiving vial, so the flies drop in. Recap both vials.
@@ -352,7 +352,7 @@ Your TA will demonstrate this oneâ€”it's hard to explain in words and it's 
 
   - Nap (or tap) the adults.
 
-  - Transfer 10â€“20 adults (a mix of males and females) to a vial of fresh medium.
+  - Transfer 10–20 adults (a mix of males and females) to a vial of fresh medium.
 
   - Label the new vial with the strain name and transfer date.
 

@@ -18,17 +18,17 @@ too fast.
 exactly which offspring came from which specific male-female pair
 (for example, a fitness comparison where you're counting offspring
 per individual female), use **1 pair per vial**. This means more
-vials, more setup time, and more scoring time â€” but it gives you
+vials, more setup time, and more scoring time — but it gives you
 the individual-level data you need.
 
 **Before you decide, ask yourself:**
 
 - Do I need to know which offspring came from which parent?
-  â†’ If yes, use 1:1 pairing.
+  → If yes, use 1:1 pairing.
 - Do I just need a large number of offspring to score a ratio?
-  â†’ If yes, 5 pairs is fine.
+  → If yes, 5 pairs is fine.
 - How many vials can I realistically maintain and score?
-  â†’ Be honest with yourself. 20 vials of 1:1 pairs is a lot of
+  → Be honest with yourself. 20 vials of 1:1 pairs is a lot of
   weekly transfers. Use your best judgment 
 
 ## The virgin check (do this before every cross)
@@ -44,13 +44,13 @@ Here's the summary:*
 2. **Isolate the females** in a single vial with food. No males.
 3. **Wait ~5 days.**
 4. **Check for larvae.**
-   - **No larvae** â†’ the females are unmated. Good to use in
+   - **No larvae** → the females are unmated. Good to use in
      your cross.
-   - **Larvae present** â†’ at least one female mated (possibly
+   - **Larvae present** → at least one female mated (possibly
      before you collected her or you've got an accidental male in the mix) **Discard
      this batch** and start over.
 
-> **Why 5 days?** It takes about 2â€“3 days for eggs to hatch into
+> **Why 5 days?** It takes about 2–3 days for eggs to hatch into
 > visible 1st-instar larvae. If you wait 5 days and see no larvae,
 > you can be confident the females haven't laid eggs.
 
@@ -86,14 +86,14 @@ Your label should include:
 - **Date** the flies go into the vial
 - **Your name(s)** and **section number**
 - **Project number** (e.g., "Proj 5")
-- **The cross** â€” what's in the vial
-  (e.g., "y/+ F1 â™€ Ã— y/y tester â™‚" or "wild type stock")
+- **The cross** — what's in the vial
+  (e.g., "y/+ F1 × Ã— y/y tester â™‚" or "wild type stock")
 - **Any pertinent details** (e.g., "remove parents on larvae sight",
-  "30Â°C", "1:1 pair â€” fitness assay")
+  "30°C", "1:1 pair — fitness assay")
 
 > **Example label:**
-> `1/15 | Y. Eline, Sec 3 | Proj 5 | y/+ F1 â™€ Ã— y/y â™‚ |
-> 5 pairs | remove P on larvae | 25Â°C`
+> `1/15 | Y. Eline, Sec 3 | Proj 5 | y/+ F1 × Ã— y/y â™‚ |
+> 5 pairs | remove P on larvae | 25°C`
 
 ### Step 2: Add your flies
 
@@ -103,7 +103,7 @@ awake. Pick whichever method your TA has demonstrated for you:
 
 | | **Nap transfer (with FlyNap)** | **Tap transfer (no napping)** |
 |---|---|---|
-| **How it works** | Nap the adults in an empty, large, foam-stoppered vial, then transfer them to the labeled cross vial with a brush or by gentle tilting. Full technique in [01-rearing.md](01-rearing.md) under "Napping (anesthetizing) flies." | Tap the closed source vial gently on the table to knock the flies to the bottom, then invert it **open-to-open** over the labeled cross vial so the flies drop in. Recap both vials. Your TA will demonstrate this â€” it looks like close-up magic the first time. |
+| **How it works** | Nap the adults in an empty, large, foam-stoppered vial, then transfer them to the labeled cross vial with a brush or by gentle tilting. Full technique in [01-rearing.md](01-rearing.md) under "Napping (anesthetizing) flies." | Tap the closed source vial gently on the table to knock the flies to the bottom, then invert it **open-to-open** over the labeled cross vial so the flies drop in. Recap both vials. Your TA will demonstrate this — it looks like close-up magic the first time. |
 | **Best when** | You need to sex the flies, pick out specific individuals, or you're not confident with awake transfers yet | Quick transfers of mixed flies where you've already identified what should go in |
 | **Watch out for** | The napping rules: never nap on the medium, ~90 seconds, 3-4 min wait, don't dump napped flies onto food | **Moist medium.** If your medium is super wet, the knocked flies will stick and/or drown before you can transfer them. Dry-ish medium is best for this method. |
 | **Learning curve** | More steps, but forgiving | A skill - practice makes perfect. It saves you all the napping. |
@@ -127,7 +127,7 @@ awake. Pick whichever method your TA has demonstrated for you:
   - Genotypes of both parents
   - Number of pairs
   - Expected F1 phenotype(s)
-  - Date to check for larvae (typically day 3â€“5)
+  - Date to check for larvae (typically day 3–5)
   - Plan: move P to a fresh vial on first sight of larvae
 
 ## When to remove the parents
@@ -173,13 +173,13 @@ don't throw them away.**
 
 - After removing the parents, the larvae will develop through
   their instars, pupate, and eclose.
-- At 25Â°C, expect the first adults to eclose about **7â€“10 days**
-  after the parents were removed (this varies by mutation â€” see
+- At 25°C, expect the first adults to eclose about **7–10 days**
+  after the parents were removed (this varies by mutation — see
   [01-rearing.md](01-rearing.md) for details).
 - **Start checking for emerging adults daily** once you expect
   eclosion.
 - **Collect and score the offspring** as they eclose. Don't wait
-  until all of them are out â€” score them in batches over a few
+  until all of them are out — score them in batches over a few
   days.
 - **Record the date you started scoring** and the date you
   finished. You need to know the total scoring window.
@@ -191,7 +191,7 @@ don't throw them away.**
 | Field | Example |
 |---|---|
 | Date scored | 1/28 |
-| Sex | â™€ or â™‚ |
+| Sex | × or â™‚ |
 | Phenotype(s) | red eyes, tan body, full wings |
 | Vial/cross ID | "Proj 5, vial 3" |
 | Notes | "slightly pale body", "one wing missing (damage?)" |
@@ -232,7 +232,7 @@ calculations.
 | **Test cross** | Heterozygote Ã— homozygous recessive | Reveals the genotype of the heterozygote | Projects 3, 5 |
 | **Backcross** | F1 Ã— one of the P generation parents | Tests dominance; tracks a trait through generations | Projects 3, 22 |
 | **Intercross (F1 Ã— F1)** | Two F1 heterozygotes mated to each other | Gives the F2 ratio (3:1 for one trait, 9:3:3:1 for two) | Projects 5, 6, 9, 10 |
-| **Mapping cross** | Diheterozygote (or trihybrid) Ã— multi-recessive tester | Gives recombination frequencies â†’ map distances | Projects 5, 7 |
+| **Mapping cross** | Diheterozygote (or trihybrid) Ã— multi-recessive tester | Gives recombination frequencies → map distances | Projects 5, 7 |
 | **Hybrid cross** | Two different inbred strains crossed | Tests hybrid vigour / heterosis | Project 13 |
 | **Self / sibling cross** | Siblings mated to each other | Tests inbreeding effects | Projects 14, 15 |
 

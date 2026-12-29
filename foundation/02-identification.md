@@ -1,8 +1,8 @@
 # Fly Identification Guide
 
 You will receive vials of *Drosophila* that look very similar at a glance.
-Before you do anything â€” before you set up a cross, before you count
-offspring, before you write a single word of your report â€” you need to be
+Before you do anything — before you set up a cross, before you count
+offspring, before you write a single word of your report — you need to be
 able to tell which strain is which and to know what "wild type" looks
 like. This page is your reference. Keep it with you and a copy in your lab
 notebook. 
@@ -66,7 +66,7 @@ you can see even a small crumpled remnant, it's vestigial.
 
 | Mutant | Gene symbol | Chromosome | What you see |
 |---|---|---|---|
-| Antennapedia | `Antp` | chr 3 | **Leg-like structures growing from the head** where antennae should be. This is one of the most visually striking mutations in *Drosophila*. Dominant. Lethal as a homozygote â€” maintained on the TM3 balancer. |
+| Antennapedia | `Antp` | chr 3 | **Leg-like structures growing from the head** where antennae should be. This is one of the most visually striking mutations in *Drosophila*. Dominant. Lethal as a homozygote — maintained on the TM3 balancer. |
 
 ## Sexing your flies
 
@@ -95,7 +95,7 @@ When you open a new vial, **before you move any flies**, write down:
 4. Your best guess at the gene symbol(s)
 5. Any flies that look "off" (e.g., a wild-type-looking fly in a mutant vial)
 
-This is your raw data for Project 1. Take a photo if you can â€” even a
+This is your raw data for Project 1. Take a photo if you can — even a
 phone photo with the vial label visible is useful. Try to get one of a single fly
 through the scope lens. You will need to become adept at taking photos through the scope
 for the Appendices of your project reports. 

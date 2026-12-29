@@ -17,11 +17,11 @@ students in lab.
 
 ## The three layers
 
-- **Layer 1 (`foundation/`)** â€” the primer. Students read this in the
+- **Layer 1 (`foundation/`)** — the primer. Students read this in the
   first two weeks. It's also the material for the first two lab sessions
   (fly rearing, ID, cross setup) and the basis for any in-lab quizzes.
 
-- **Layer 2 (`projects/`)** â€” one page per project group. Each page
+- **Layer 2 (`projects/`)** — one page per project group. Each page
   gives: plain-English explanation of what's being tested, recommended
   background reading, strain recommendations with rationale, and a sketch
   of the experimental design. It deliberately does *not* give students a
@@ -29,7 +29,7 @@ students in lab.
   their own experiments; the report has a "Experimental Design" section
   that's graded on the quality of the student's plan.
 
-- **Layer 3 (`references/`)** â€” curated open-access papers and external
+- **Layer 3 (`references/`)** — curated open-access papers and external
   links. The PDFs live in `references/papers/` so students can download
   them directly. The professor may prefer to mirror them into Canvas; the
   `paper-index.md` is the list either way.
@@ -101,9 +101,9 @@ list or drop them.
 ### Strain data: what's confirmed vs. what needs the Carolina handbook
 
 Confirmed (from the TA's Carolina catalog check):
-- Yellow, White, Bar â†’ X chromosome (chr 1)
-- Apterous, Vestigial â†’ chr 2
-- Sepia, Wrinkled, Ebony, Antennapedia â†’ chr 3
+- Yellow, White, Bar → X chromosome (chr 1)
+- Apterous, Vestigial → chr 2
+- Sepia, Wrinkled, Ebony, Antennapedia → chr 3
 - Apterous is the Carolina stock `ap56f` (a wingless allele; differs from
   the standard `ap` at chr 3 in the reference genome)
 - Antennapedia is maintained on `TM3` balancer: `Antp(=[73b] ss[a] / TM3

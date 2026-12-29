@@ -28,7 +28,7 @@ Key facts:
 different mutation is not.
 
 **Why this is interesting:** Most recessive mutations are not lethal
-when homozygous â€” the fly just looks different. `Antp` is special
+when homozygous — the fly just looks different. `Antp` is special
 because the heterozygote is the *only* viable genotype. This is
 maintained in the lab using the balancer chromosome.
 
@@ -48,7 +48,7 @@ maintained in the lab using the balancer chromosome.
 2. **For a non-lethal control:** Pick a recessive mutation that is NOT
    lethal (e.g., `vg` vestigial). Cross `vg/vg` Ã— `vg/vg` (or `vg/+`
    Ã— `vg/+`). You should see viable homozygous `vg/vg` offspring.
-   This demonstrates that homozygosity is not inherently lethal â€” it's
+   This demonstrates that homozygosity is not inherently lethal — it's
    specific to `Antp`.
 
 **What to score:**
@@ -72,7 +72,7 @@ changes.
 
 **This is a multi-generation project.** It will take several rounds of
 crossing. Talk to the lab coordinator (Claire Warren) before you start
-â€” she is doing this project as well and can advise on the cross
+— she is doing this project as well and can advise on the cross
 strategy.
 
 **General approach (discuss with Claire before finalizing):**
@@ -94,7 +94,7 @@ Spend time thinking through:
 - How many generations do you need?
 - How will you control for the genetic background?
 - What's your sample size per generation?
-- How will you quantify the phenotype (it's not just present/absent â€”
+- How will you quantify the phenotype (it's not just present/absent —
   you can score the number of leg segments, their length, etc.)
 
 ## Balancer chromosomes: what are they?
@@ -117,10 +117,10 @@ mutations indefinitely without losing them from the population.
 
 - **McGinnis, W. & Kimmel, C. (1979).** "The primary
   antennapedia mutation of Drosophila melanogaster converts
-  antennal cells to leg cells." *Cell* 16:773â€“781. The classic paper
+  antennal cells to leg cells." *Cell* 16:773–781. The classic paper
   on Antp.
 - **Grbic, S. & McGinnis, W. (1994).** "Antennapedia is involved in
   the spatial regulation of leg and antenna development." *Development*
-  120:1005â€“1016.
+  120:1005–1016.
 - **Your textbook**, the section on balancer chromosomes and lethal
   mutations.

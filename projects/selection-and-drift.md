@@ -17,7 +17,7 @@ particular allele changes.
 3. **Score every offspring** in each generation for the phenotype of
    interest.
 4. **Calculate the allele (or phenotype) frequency** each generation.
-5. **Repeat for 3â€“6 generations** (depending on the project).
+5. **Repeat for 3–6 generations** (depending on the project).
 6. **Analyze** how the frequency changed and why.
 
 ## Project 16: Selective advantage or disadvantage (400 pts)
@@ -30,21 +30,21 @@ viability or fecundity than flies without it).
 
 | Mutation | Why it might have a fitness effect |
 |---|---|
-| `vg` (vestigial) | Can't fly â†’ harder to find food/mates â†’ likely disadvantage |
-| `ap56f` (apterous) | No wings at all â†’ same as above, possibly worse |
-| `W` (wrinkled) | Wrinkled wings â†’ impaired flight â†’ possible disadvantage |
-| `y` (yellow) | Body color â†’ possible effect on mate choice or predation |
-| `B` (bar) | Reduced eye size â†’ impaired vision â†’ possible disadvantage |
+| `vg` (vestigial) | Can't fly → harder to find food/mates → likely disadvantage |
+| `ap56f` (apterous) | No wings at all → same as above, possibly worse |
+| `W` (wrinkled) | Wrinkled wings → impaired flight → possible disadvantage |
+| `y` (yellow) | Body color → possible effect on mate choice or predation |
+| `B` (bar) | Reduced eye size → impaired vision → possible disadvantage |
 
 **Pick your mutation based on a hypothesis.** Don't just pick one
-at random â€” think about *why* the mutation might affect fitness and
+at random — think about *why* the mutation might affect fitness and
 what prediction that gives you.
 
 **Experimental design sketch:**
 1. Set up vials with a known starting frequency of the mutant allele
    (e.g., cross `vg/+` Ã— `vg/+` to get a 1:2:1 ratio, or mix known
    numbers of mutant and wild-type flies).
-2. Let them reproduce for 3â€“5 generations.
+2. Let them reproduce for 3–5 generations.
 3. Each generation, score the phenotype of a sample of offspring.
 4. Calculate the mutant allele frequency each generation.
 5. Plot frequency vs. generation.
@@ -89,8 +89,8 @@ selection** and **environment-dependent selection**, two of the main
 mechanisms that maintain genetic variation in natural populations.
 
 **Environmental variables you can change in a lab:**
-- **Temperature:** 18Â°C vs. 25Â°C vs. 29Â°C (Drosophila develop at all
-  three; 25Â°C is standard)
+- **Temperature:** 18°C vs. 25°C vs. 29°C (Drosophila develop at all
+  three; 25°C is standard)
 - **Food type/quantity:** Rich medium vs. lean medium
 - **Population density:** High density vs. low density in the vial
 - **Light cycle:** 12:12 vs. 18:6 light:dark
@@ -107,10 +107,10 @@ mechanisms that maintain genetic variation in natural populations.
 
 **Experimental design sketch:**
 1. Choose your mutation and your two environments.
-2. Set up replicate vials in EACH environment (e.g., 5 vials at 18Â°C
-   and 5 vials at 29Â°C).
+2. Set up replicate vials in EACH environment (e.g., 5 vials at 18°C
+   and 5 vials at 29°C).
 3. Start with the same initial allele frequency in both.
-4. Track the allele frequency in both environments for 3â€“5
+4. Track the allele frequency in both environments for 3–5
    generations.
 5. Compare the trajectory in the two environments.
 6. If the mutation rises in one environment and falls in the other,
@@ -126,7 +126,7 @@ statistical model).
 **Hypothesis:** Genetic drift (random change in allele frequency) is
 stronger in small populations than in large populations.
 
-**The classic experiment (inspired by Peter Buri, 1937â€“1945):**
+**The classic experiment (inspired by Peter Buri, 1937–1945):**
 Buri set up many replicate populations of Drosophila with a known
 initial allele frequency (50:50 for a marker gene) and let them
 reproduce for many generations. In small populations, the allele
@@ -135,15 +135,15 @@ frequency fluctuated wildly and often went to fixation (100%) or loss
 
 **Experimental design sketch:**
 1. Choose a **visible marker** that is neutral (no fitness effect).
-   Good candidates: `y` (yellow body â€” probably nearly neutral), `se`
-   (sepia eyes â€” probably nearly neutral).
+   Good candidates: `y` (yellow body — probably nearly neutral), `se`
+   (sepia eyes — probably nearly neutral).
 2. Set up two groups of replicate vials:
-   - **Small populations:** 2â€“5 pairs per vial, 10â€“20 replicates
-   - **Large populations:** 20â€“50 pairs per vial, 5â€“10 replicates
+   - **Small populations:** 2–5 pairs per vial, 10–20 replicates
+   - **Large populations:** 20–50 pairs per vial, 5–10 replicates
 3. Start each vial with a known initial frequency (e.g., 50:50).
 4. Each generation, transfer a fixed number of flies to fresh medium
    (bottleneck). Record the phenotype of each transferred fly.
-5. Track the allele frequency in each replicate over 5â€“10 generations.
+5. Track the allele frequency in each replicate over 5–10 generations.
 6. Compare the **variance** in allele frequency across replicates in
    the small vs. large group.
 
@@ -162,11 +162,11 @@ replicates. Start early.
 
 - **Buri, P.W. (1956).** "Genical changes in populations of Drosophila
   pseudoobscura during migration in a laboratory environment."
-  *Evolution* 10:131â€“157. The classic drift paper.
+  *Evolution* 10:131–157. The classic drift paper.
 - **Wright, S. (1931).** "Evolution in Mendelian populations."
-  *Genetics* 16:97â€“159. The theoretical foundation for drift.
+  *Genetics* 16:97–159. The theoretical foundation for drift.
 - **Your textbook**, the chapter on genetic drift (the project
   description references chapter 25).
 - **Keller, L.F. (2009).** "Inbreeding effects in wild populations."
-  *Trends in Ecology & Evolution* 24:62â€“72. (Also relevant for the
+  *Trends in Ecology & Evolution* 24:62–72. (Also relevant for the
   inbreeding projects.)

@@ -18,7 +18,7 @@ you need to frame your hypothesis carefully.
 
 ## Workable framings
 
-### Option A: Hybrid vigour (heterosis) â€” Project 13
+### Option A: Hybrid vigour (heterosis) — Project 13
 
 **Hypothesis:** F1 hybrids from crossing two different Carolina stocks
 have higher fitness (viability, fecundity, development speed) than
@@ -45,17 +45,17 @@ standard way to test heterosis in lab populations.
 mean offspring count (or faster development) than either parental group,
 that's evidence of hybrid vigour.
 
-### Option B: Multi-strain comparison â€” Project 14
+### Option B: Multi-strain comparison — Project 14
 
 **Hypothesis:** The effect of outcrossing (hybrid vigour) is the same
 across different strain pairs.
 
-**Extension of Option A:** Instead of one cross, do 3â€“4 different strain
+**Extension of Option A:** Instead of one cross, do 3–4 different strain
 pairs and test whether the *magnitude* of the hybrid advantage is the
 same for each pair. If it differs, that tells you something about which
 combinations of genetic backgrounds are most compatible.
 
-### Option C: Sibling vs. unrelated mating â€” Project 15
+### Option C: Sibling vs. unrelated mating — Project 15
 
 **Hypothesis:** Mating between close relatives (full siblings) produces
 fewer viable offspring than mating between unrelated individuals (from
@@ -79,7 +79,7 @@ outcrossing *between* inbred lines?"
 with limited sample sizes. If you attempt this project, be prepared to
 discuss the power of your experiment in your report. A well-designed
 experiment that doesn't detect a significant effect is still a
-valid contribution â€” the key is that your experimental design section
+valid contribution — the key is that your experimental design section
 shows you thought through the statistics.
 
 ## Reading
@@ -89,11 +89,11 @@ shows you thought through the statistics.
   depression and heterosis. (Not open access, but your library likely
   has it.)
 - **Keller, L.F. (2009).** "Inbreeding effects in wild populations."
-  *Trends in Ecology & Evolution* 24:62â€“72. Open access review.
-  â†’ See `references/paper-index.md`
+  *Trends in Ecology & Evolution* 24:62–72. Open access review.
+  → See `references/paper-index.md`
 - **Charlesworth, D. & Charlesworth, B. (1987).** "Inbreeding
   depression and its evolutionary consequences." *Annual Review of
-  Ecology and Systematics* 18:237â€“268.
+  Ecology and Systematics* 18:237–268.
 
 ## What to write in your report
 

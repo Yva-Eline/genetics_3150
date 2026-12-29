@@ -9,11 +9,11 @@ build on each other, so read them in order.
 ## The big idea
 
 Genes are arranged linearly on chromosomes. When two genes are on the
-*same* chromosome, they tend to be inherited together â€” this is called
+*same* chromosome, they tend to be inherited together — this is called
 **linkage**. The closer two genes are to each other, the more tightly
 they're linked (the less often a recombination event will separate them).
 When two genes are on *different* chromosomes (or very far apart on the
-same chromosome), they assort independently â€” this is Mendel's second law.
+same chromosome), they assort independently — this is Mendel's second law.
 
 The central tool you'll use is **recombination frequency**, which you can
 convert into a map distance in centimorgans (cM).
@@ -33,7 +33,7 @@ include the double homozygote.
 **Example setup (hypothetical):**
 - P: `y/y ; +/+`  Ã—  `+/+ ; w/w`  (both on X)
 - F1: all `y/+ ; w/+` (diheterozygotes)
-- F2: intercross F1 â†’ you'll get 16 genotypic classes, including
+- F2: intercross F1 → you'll get 16 genotypic classes, including
   `y/y ; w/w` (the double homozygote you want)
 
 **Why this matters:** The F1 diheterozygote is the *parent* of your
@@ -167,12 +167,12 @@ classes.
 ## Reading for these projects
 
 - **Sturtevant, T.H. (1913).** "The linear arrangement of six factor
-  symbols in Drosophila." *Genetics* 1:129â€“122. The original three-point
+  symbols in Drosophila." *Genetics* 1:129–122. The original three-point
   mapping paper. Short and readable.
-  â†’ See `references/paper-index.md`
+  → See `references/paper-index.md`
 
 - **Muller, H.J. (1916).** "The mechanism of chromosomal
-  interchange." *J. Exp. Zool.* 23:315â€“342. On recombination.
+  interchange." *J. Exp. Zool.* 23:315–342. On recombination.
 
 - **Your textbook**, the chapter on linkage and mapping (the project
   description references sections 7.1 and 7.2).

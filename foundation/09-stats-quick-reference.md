@@ -49,7 +49,7 @@ E_dominant = 90, E_recessive = 30
 df = 2 - 1 = 1
 Critical value = 3.841
 
-1.111 < 3.841 â†’ fail to reject Hâ‚€. Ratio is consistent with 3:1.
+1.111 < 3.841 → fail to reject Hâ‚€. Ratio is consistent with 3:1.
 ```
 
 ### Worked example: 9:3:3:1 test
@@ -68,7 +68,7 @@ Observed: 108 : 42 : 35 : 15.
 df = 4 - 1 = 3
 Critical value = 7.815
 
-1.387 < 7.815 â†’ fail to reject Hâ‚€. Ratio is consistent with 9:3:3:1.
+1.387 < 7.815 → fail to reject Hâ‚€. Ratio is consistent with 9:3:3:1.
 ```
 
 ## 2. Recombination Frequency

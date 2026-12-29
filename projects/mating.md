@@ -22,7 +22,7 @@ homozygosity; disassortative mating increases heterozygosity.
 
 1. Put a mixed group of flies (different phenotypes) in a single vial
    or observation chamber.
-2. Observe and record mating pairs over a period of time (e.g., 1â€“2
+2. Observe and record mating pairs over a period of time (e.g., 1–2
    hours).
 3. For each mating event, record the phenotypes of both mates.
 4. Compile a contingency table:
@@ -41,7 +41,7 @@ homozygosity; disassortative mating increases heterozygosity.
 1. Set up vials with a known mixture of phenotypes (e.g., 5 yellow
    males + 5 wild-type males + 5 yellow females + 5 wild-type
    females).
-2. Let them mate for a fixed period (e.g., 24â€“48 hours).
+2. Let them mate for a fixed period (e.g., 24–48 hours).
 3. Remove the parents and score the offspring.
 4. If mating was random, the offspring genotype frequencies should
    match the Hardy-Weinberg expectation based on the parental
@@ -75,5 +75,5 @@ a lot of flies and careful scoring (Approach B). Plan accordingly.
 
 - **Your textbook**, the chapter on mating systems and Hardy-Weinberg
   equilibrium.
-- **Assortative mating in Drosophila** â€” search for review articles on
+- **Assortative mating in Drosophila** — search for review articles on
   mate choice in Drosophila. There's a rich literature on this topic.

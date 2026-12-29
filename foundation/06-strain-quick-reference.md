@@ -43,5 +43,5 @@
 - Always label vials *before* adding flies
 - Get **virgin females** for any cross (see `01-rearing.md`)
 - Record the date you set up every cross
-- Score at least 50â€“100 offspring per cross for reliable stats
+- Score at least 50–100 offspring per cross for reliable stats
 - If a vial looks "off" (mold, no flies, unexpected phenotype), flag it to your TA immediately

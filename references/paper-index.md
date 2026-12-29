@@ -7,13 +7,13 @@ one-line "why this paper" note.*
 ## Foundational Drosophila genetics
 
 - **Muller, H.J. (1927).** "The problem of chromosomal mutation."
-  *J. Hered.* 18:1â€“7.
+  *J. Hered.* 18:1–7.
   *Why:* Muller's overview of how mutations work at the chromosomal
   level. Short and readable.
 
 - **Sturtevant, A.H. (1913).** "The linear arrangement of six factor
   symbols in Drosophila, as shown by their mode of association."
-  *Am. Nat.* 47:292â€“302.
+  *Am. Nat.* 47:292–302.
   *Why:* The original three-point mapping paper. The foundation of
   genetic mapping. Essential reading for Projects 5, 6, 7.
 
@@ -26,14 +26,14 @@ one-line "why this paper" note.*
 
 - **Sturtevant, A.H. (1913).** (see above)
 - **Muller, H.J. (1916).** "The mechanism of chromosomal interchange."
-  *J. Exp. Zool.* 23:315â€“342.
+  *J. Exp. Zool.* 23:315–342.
   *Why:* On the physical mechanism of recombination (crossing over).
 
 ## Sex linkage and nondisjunction
 
 - **Morgan, T.H. (1910).** "A modification of Lee's theory of
   inheritance involving a paired chromosome factor." *Science* 31:
-  132â€“133.
+  132–133.
   *Why:* The short paper where Morgan first described the white-eye
   mutation and its sex-linked inheritance. A landmark.
 
@@ -43,7 +43,7 @@ one-line "why this paper" note.*
 ## Epistasis and gene interaction
 
 - **Bridges, C.B. (1919).** "A study of linkage in Drosophila with
-  special reference to the third chromosome." *Amer. Nat.* 53:73â€“83.
+  special reference to the third chromosome." *Amer. Nat.* 53:73–83.
   *Why:* Early work on gene interaction on chr 3.
 
 - **Your textbook**, the chapter on epistasis.
@@ -52,49 +52,49 @@ one-line "why this paper" note.*
 
 - **McGinnis, W. & Kimmel, C. (1979).** "The primary antennapedia
   mutation of Drosophila melanogaster converts antennal cells to leg
-  cells." *Cell* 16:773â€“781.
+  cells." *Cell* 16:773–781.
   *Why:* The classic Antp paper. Explains the molecular mechanism
   (Antp is a transcription factor that specifies leg vs. antenna
   identity). Essential for Projects 11 and 22.
 
 - **Grbic, S. & McGinnis, W. (1994).** "Antennapedia is involved in
   the spatial regulation of leg and antenna development."
-  *Development* 120:1005â€“1016.
+  *Development* 120:1005–1016.
   *Why:* More detail on Antp function.
 
 - **Acosta-Hernandez, N. et al. (1993).** "Antennapedia
   specification in Drosophila: the head and leg sectors."
-  *Development* 118:971â€“984.
+  *Development* 118:971–984.
   *Why:* On the genetic regulation of Antp.
 
 ## Inbreeding and outbreeding
 
 - **Keller, L.F. (2009).** "Inbreeding effects in wild populations."
-  *Trends in Ecology & Evolution* 24:62â€“72.
+  *Trends in Ecology & Evolution* 24:62–72.
   *Why:* A modern, accessible review of inbreeding depression.
   Essential for Projects 13, 14, 15.
 
 - **Charlesworth, D. & Charlesworth, B. (1987).** "Inbreeding
   depression and its evolutionary consequences." *Annu. Rev. Ecol.
-  Syst.* 18:237â€“268.
+  Syst.* 18:237–268.
   *Why:* The theoretical framework for inbreeding depression.
 
 ## Selection and drift
 
 - **Buri, P.W. (1956).** "Genical changes in populations of Drosophila
   pseudoobscura during migration in a laboratory environment."
-  *Evolution* 10:131â€“157.
+  *Evolution* 10:131–157.
   *Why:* The classic experimental demonstration of genetic drift.
   Essential for Project 21.
 
 - **Wright, S. (1931).** "Evolution in Mendelian populations."
-  *Genetics* 16:97â€“159.
+  *Genetics* 16:97–159.
   *Why:* The theoretical foundation for drift and selection. Long but
   foundational.
 
 - **Haldane, J.B.S. (1925).** "Mathematical theory of evolution
   applicable to the inheritance of height in man and size of
-  corpuscle in haematozoa." *Trans. R. Soc. Lond. B* 214:796â€“823.
+  corpuscle in haematozoa." *Trans. R. Soc. Lond. B* 214:796–823.
   *Why:* The original paper on selection coefficients.
 
 ## Temperature-sensitive mutations
@@ -114,12 +114,12 @@ one-line "why this paper" note.*
 ## External resources
 
 - **Drosophila Genome Database (DGD):**
-  <https://dgd.biology.arizona.edu/> â€” gene information, mutant
+  <https://dgd.biology.arizona.edu/> — gene information, mutant
   alleles, chromosome maps
 - **Bloomington Drosophila Stock Center:**
-  <https://stockcenter.bloomington.org/> â€” the major Drosophila stock
+  <https://stockcenter.bloomington.org/> — the major Drosophila stock
   repository. Has detailed genotype information for every stock.
 - **Carolina Biological Drosophila handbook:** The specific catalog
   you're using. Contains the chromosome map with distances.
-- **FlyBase:** <https://flybase.org/> â€” comprehensive Drosophila
+- **FlyBase:** <https://flybase.org/> — comprehensive Drosophila
   genetics database

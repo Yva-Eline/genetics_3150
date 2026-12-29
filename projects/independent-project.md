@@ -9,14 +9,14 @@ You can propose to test a hypothesis **not listed** in the project
 options. You do NOT have to conduct the experiment to earn the 150
 points. You just have to write a compelling proposal.
 
-### What to include (1â€“2 pages max)
+### What to include (1–2 pages max)
 
 1. **Title:** A clear, descriptive title for your proposed experiment.
 
-2. **Background (3â€“5 sentences):** What is the topic? Why is it
+2. **Background (3–5 sentences):** What is the topic? Why is it
    interesting? What do we already know?
 
-3. **Hypothesis (1â€“2 sentences):** A clear, testable statement.
+3. **Hypothesis (1–2 sentences):** A clear, testable statement.
    "I hypothesize that [X] will [Y] when [Z]."
 
 4. **Predictions:** If your hypothesis is true, what specific results
@@ -45,14 +45,14 @@ points. You just have to write a compelling proposal.
 - Don't propose something that requires equipment you don't have
   (e.g., "I'll sequence the genome").
 - Don't propose something that's just a re-run of an existing project
-  with a different strain â€” that's not a new hypothesis.
+  with a different strain — that's not a new hypothesis.
 - Good candidates for novel hypotheses:
   - Epistasis between a wing mutation and a body color mutation
     (cross-phenotype interaction)
   - The effect of population density on the expression of a mutation
   - Whether a mutation affects mating success (fecundity assay)
   - Temperature-dependent expression of a mutation that's normally
-    invisible at 25Â°C
+    invisible at 25°C
   - The effect of inbreeding on a quantitative trait (bristle number)
 
 ## Project 24: Conducting the proposed experiment

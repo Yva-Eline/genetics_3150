@@ -6,7 +6,7 @@ instructor can contribute changes.
 ## For the instructor
 
 All content is plain Markdown and CSV. Edit in your editor of choice or
-directly in the GitHub web interface (click a file â†’ pencil icon â†’ edit â†’
+directly in the GitHub web interface (click a file → pencil icon → edit →
 commit).
 
 ## For TAs

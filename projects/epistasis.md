@@ -5,7 +5,7 @@
 ## What you're testing
 
 Whether two mutations that affect the *same* phenotype (e.g., both
-affect eye color) interact â€” that is, whether the effect of one mutation
+affect eye color) interact — that is, whether the effect of one mutation
 depends on the presence of the other. This is called **epistasis**.
 
 ## The basic logic
@@ -15,7 +15,7 @@ If you cross two mutants that affect the same trait:
 ```
 P:  mutant A / mutant A   Ã—   mutant B / mutant B
 F1: A/a ; B/b             (diheterozygote)
-F2: intercross F1 â†’ score phenotypes
+F2: intercross F1 → score phenotypes
 ```
 
 - If the two mutations are in the **same gene** (allelic), the F1 will
@@ -61,7 +61,7 @@ You need two mutants that affect the **same** phenotype. Your options:
 - Your textbook, the chapter on epistasis (the project description
   references chapter 5).
 - **Bridges, C.B. (1919).** "A study of linkage in Drosophila with
-  special reference to the third chromosome." *Amer. Nat.* 53:73â€“83.
+  special reference to the third chromosome." *Amer. Nat.* 53:73–83.
   Early work on gene interaction.
 
 ## Experimental design checklist
@@ -75,4 +75,4 @@ You need two mutants that affect the **same** phenotype. Your options:
 - [ ] What is my F2 expected ratio if there's NO epistasis?
 - [ ] What ratios would indicate each type of epistasis?
 - [ ] How many F2 offspring do I need to distinguish, say, 9:3:3:1 from
-      9:3:4? (Hint: you need a lot â€” aim for 200+)
+      9:3:4? (Hint: you need a lot — aim for 200+)
