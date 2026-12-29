@@ -7,8 +7,8 @@
 In *Drosophila*, sex is determined by the X:A ratio (number of X chromosomes to number of autosomal sets). Normal flies are XX (female)
 or XY (male). If mating is random and there's no sex-linked lethality, you expect **1 male : 1 female** in the offspring.
 
-Your null hypothesis (Hâ‚€): the sex ratio is 1:1.
-Your alternative hypothesis (Hâ‚): the sex ratio is not 1:1.
+Your null hypothesis (H₀): the sex ratio is 1:1.
+Your alternative hypothesis (H₁): the sex ratio is not 1:1.
 
 ## The chi-square goodness-of-fit test
 
@@ -21,31 +21,31 @@ The chi-square test compares your **observed** counts to your **expected** count
    - Let `O_female` = observed number of females
    - Let `N = O_male + O_female` = total
 
-2. **Calculate expected counts** under Hâ‚€ (1:1 ratio):
+2. **Calculate expected counts** under H₀ (1:1 ratio):
    - `E_male = N / 2`
    - `E_female = N / 2`
 
 3. **Calculate the chi-square statistic:**
 
    ```
-   Ï‡Â² = Î£ [(O - E)Â² / E]
-      = [(O_male - E_male)Â² / E_male] + [(O_female - E_female)Â² / E_female]
+   χ² = ∑ [(O - E)² / E]
+      = [(O_male - E_male)² / E_male] + [(O_female - E_female)² / E_female]
    ```
 
 4. **Determine degrees of freedom:**
    - `df = (number of categories) - 1 = 2 - 1 = 1`
 
 5. **Find the critical value** from a chi-square distribution table
-   at `df = 1` and your chosen significance level (usually Î± = 0.05).
-   - Critical value at df = 1, Î± = 0.05: **3.841**
+   at `df = 1` and your chosen significance level (usually α± = 0.05).
+   - Critical value at df = 1, α± = 0.05: **3.841**
 
 ![**Image 1:** Chi-square distribution table](../images/chi-square-distribution-table.png)
 
 
 6. **Compare:**
-   - If `Ï‡Â² < 3.841`: fail to reject Hâ‚€. The sex ratio is consistent
+   - If `χ² < 3.841`: fail to reject H₀. The sex ratio is consistent
      with 1:1.
-   - If `Ï‡Â² â‰¥ 3.841`: reject Hâ‚€. The sex ratio deviates significantly
+   - If `χ² ≥ 3.841`: reject H₀. The sex ratio deviates significantly
      from 1:1.
 
 ### Worked example
@@ -55,14 +55,14 @@ You score 105 males and 95 females. N = 200.
 ```
 E_male = E_female = 100
 
-Ï‡Â² = [(105-100)Â²/100] + [(95-100)Â²/100]
+χ² = [(105-100)²/100] + [(95-100)²/100]
    = [25/100] + [25/100]
    = 0.25 + 0.25
    = 0.50
 
 df = 1, critical value = 3.841
 
-0.50 < 3.841 → fail to reject Hâ‚€. Sex ratio is consistent with 1:1.
+0.50 < 3.841 → fail to reject H₀. Sex ratio is consistent with 1:1.
 ```
 
 ### Common mistakes

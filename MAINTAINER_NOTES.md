@@ -41,7 +41,7 @@ students in lab.
 The instructor has an R / evolutionary biology background and is
 comfortable with Git. Plain Markdown in a GitHub repo:
 - is editable in the browser (no local setup)
-- renders on GitHub Pages with zero config (if he wants a URL for students)
+- renders on GitHub Pages with zero config (if you want a URL for students)
 - can be mirrored to Canvas by copying files
 - has no dependencies that can break when a tool is deprecated
 

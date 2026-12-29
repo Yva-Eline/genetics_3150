@@ -87,12 +87,12 @@ Your label should include:
 - **Your name(s)** and **section number**
 - **Project number** (e.g., "Proj 5")
 - **The cross** — what's in the vial
-  (e.g., "y/+ F1 × Ã— y/y tester â™‚" or "wild type stock")
+  (e.g., "y/+ F1 × × y/y tester ×" or "wild type stock")
 - **Any pertinent details** (e.g., "remove parents on larvae sight",
   "30°C", "1:1 pair — fitness assay")
 
 > **Example label:**
-> `1/15 | Y. Eline, Sec 3 | Proj 5 | y/+ F1 × Ã— y/y â™‚ |
+> `1/15 | Y. Eline, Sec 3 | Proj 5 | y/+ F1 × × y/y × |
 > 5 pairs | remove P on larvae | 25°C`
 
 ### Step 2: Add your flies
@@ -191,7 +191,7 @@ don't throw them away.**
 | Field | Example |
 |---|---|
 | Date scored | 1/28 |
-| Sex | × or â™‚ |
+| Sex | × or × |
 | Phenotype(s) | red eyes, tan body, full wings |
 | Vial/cross ID | "Proj 5, vial 3" |
 | Notes | "slightly pale body", "one wing missing (damage?)" |
@@ -229,10 +229,10 @@ calculations.
 
 | Cross type | What you do | What it tells you | Typical use |
 |---|---|---|---|
-| **Test cross** | Heterozygote Ã— homozygous recessive | Reveals the genotype of the heterozygote | Projects 3, 5 |
-| **Backcross** | F1 Ã— one of the P generation parents | Tests dominance; tracks a trait through generations | Projects 3, 22 |
-| **Intercross (F1 Ã— F1)** | Two F1 heterozygotes mated to each other | Gives the F2 ratio (3:1 for one trait, 9:3:3:1 for two) | Projects 5, 6, 9, 10 |
-| **Mapping cross** | Diheterozygote (or trihybrid) Ã— multi-recessive tester | Gives recombination frequencies → map distances | Projects 5, 7 |
+| **Test cross** | Heterozygote × homozygous recessive | Reveals the genotype of the heterozygote | Projects 3, 5 |
+| **Backcross** | F1 × one of the P generation parents | Tests dominance; tracks a trait through generations | Projects 3, 22 |
+| **Intercross (F1 × F1)** | Two F1 heterozygotes mated to each other | Gives the F2 ratio (3:1 for one trait, 9:3:3:1 for two) | Projects 5, 6, 9, 10 |
+| **Mapping cross** | Diheterozygote (or trihybrid) × multi-recessive tester | Gives recombination frequencies → map distances | Projects 5, 7 |
 | **Hybrid cross** | Two different inbred strains crossed | Tests hybrid vigour / heterosis | Project 13 |
 | **Self / sibling cross** | Siblings mated to each other | Tests inbreeding effects | Projects 14, 15 |
 

@@ -20,7 +20,7 @@
   female indicates she has not mated (virgin female).
 
 - **Napping:** Colloquial term for anesthetizing flies using
-  FlyNap (or COâ‚‚). A "napped" fly is temporarily immobile but
+  FlyNap (or CO₂). A "napped" fly is temporarily immobile but
   alive and will recover in ~30 minutes.
 
 - **Flug:** The tight-fit foam stopper on *Drosophila* rearing vials.
@@ -70,7 +70,7 @@
 
 - **F1 (First filial generation):** The offspring of the P cross.
 
-- **F2 (Second filial generation):** The offspring of an F1 Ã— F1
+- **F2 (Second filial generation):** The offspring of an F1 × F1
   intercross.
 
 - **Test cross:** Crossing an individual of unknown genotype to a
@@ -184,13 +184,13 @@
 
 ## Statistics
 
-- **Null hypothesis (Hâ‚€):** The default assumption that there is no
-  effect or no difference. In the sex ratio test: Hâ‚€ = 1:1 ratio.
+- **Null hypothesis (H₀):** The default assumption that there is no
+  effect or no difference. In the sex ratio test: H₀ = 1:1 ratio.
 
-- **Alternative hypothesis (Hâ‚):** The hypothesis you're trying to
-  support. In the sex ratio test: Hâ‚ = ratio is not 1:1.
+- **Alternative hypothesis (H₁):** The hypothesis you're trying to
+  support. In the sex ratio test: H₁ = ratio is not 1:1.
 
-- **Chi-square (Ï‡Â²) goodness-of-fit test:** A statistical test that
+- **Chi-square (χ²) goodness-of-fit test:** A statistical test that
   compares observed counts to expected counts. Used to test whether a
   ratio fits a theoretical expectation.
 
@@ -198,11 +198,11 @@
   goodness-of-fit test with no estimated parameters).
 
 - **P-value:** The probability of observing data as extreme as (or more
-  extreme than) what you got, assuming Hâ‚€ is true. If p < 0.05, you
-  typically reject Hâ‚€.
+  extreme than) what you got, assuming H₀ is true. If p < 0.05, you
+  typically reject H₀.
 
-- **Significance level (Î±):** The threshold for p-value below which you
-  reject Hâ‚€. Typically 0.05.
+- **Significance level (α±):** The threshold for p-value below which you
+  reject H₀. Typically 0.05.
 
-- **Critical value:** The chi-square value above which you reject Hâ‚€,
-  for a given df and Î±.
+- **Critical value:** The chi-square value above which you reject H₀,
+  for a given df and α±.
